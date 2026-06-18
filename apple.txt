@@ -1,0 +1,23 @@
+Workflow of Git
+
+1.installization
+   git init
+
+2.configuration
+  git config user.name "username"
+  git config user.email "email"
+
+3.add the files
+  git add .
+
+4.commit
+  git commit -m "message"
+
+5.connection
+  git remote add orgin url
+
+6.pust the file
+  git push origin master
+
+7.pull the file
+  git pull origin master

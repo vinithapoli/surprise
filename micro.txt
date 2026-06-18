@@ -1,0 +1,10 @@
+Branching Commands
+
+1.git branch
+2.git branch branchname
+3.git checkout branchname
+4.git switch branchname
+5.git checkout -b newbranchname
+6.git merge branchname
+7.git branch -d branchname
+8.git branch -a
