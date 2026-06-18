@@ -1,0 +1,18 @@
+File Permission
+
+Linux file permissions determine who can read, write, and execute files.
+
+Types:
+r = Read
+w = Write
+x = Execute
+
+Users:
+u = Owner/user
+g = Group
+o = Others
+
+Commands:
+
+1.ls -l
+2.chmod permissions filename
