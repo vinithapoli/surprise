@@ -1,5 +1,6 @@
 User Management Commands
 
+
 1.useradd username (Or) adduser username
 2.whoami
 3.who
@@ -9,4 +10,17 @@ User Management Commands
 7.userdel username (Or) userdel-r username
 8.passwd username
 9.sudo su (Or) sudo su-
+
+
+whoami
+id
+users
+who
+sudo adduser username
+sudo passwd username
+sudo usermod -aG group username
+sudo deluser username
+sudo userdel username
+groups
+sudo su
 
