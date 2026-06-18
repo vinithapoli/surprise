@@ -1,0 +1,12 @@
+User Management Commands
+
+1.useradd username (Or) adduser username
+2.whoami
+3.who
+4.cat/etc/passwd (Or) getent passwd
+5.su username (Or) su-username
+6.exit
+7.userdel username (Or) userdel-r username
+8.passwd username
+9.sudo su (Or) sudo su-
+
